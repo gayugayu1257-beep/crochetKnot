@@ -1,0 +1,87 @@
+/* Container grid for Wishlist / Cart */
+.wishlist-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Individual card styling */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  background-color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Card image */
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Card text */
+.card p {
+  margin: 10px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Actions container: heart + button */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Heart icon */
+.heart {
+  cursor: pointer;
+  color: gray;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.heart.liked {
+  color: red;
+}
+
+/* Buy Now button */
+button {
+  background-color: orange;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: darkorange;
+}
+
+/* Empty cart or wishlist message */
+.wishlist-container p:first-child {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .wishlist-container {
+    grid-template-columns: 1fr;
+  }
+}

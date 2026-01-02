@@ -1,0 +1,105 @@
+.hero {
+  background: #fff8ee;
+  padding: 80px 20px 100px;
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Badge */
+.hero-badge {
+  display: inline-block;
+  background: rgb(192, 238, 101);
+  color: rgb(15, 15, 15);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 24px;
+}
+
+/* Title */
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 56px;
+  font-weight: 600;
+  color: #3b3b3b;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+/* Text */
+.hero-text {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color: #6b6b6b;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary */
+.btn.primary {
+  background: #d48cb3;
+  color: white;
+  border: none;
+}
+
+.btn.primary:hover {
+  background: #c1749f;
+}
+
+/* Secondary */
+.btn.secondary {
+  background: white;
+  color: #3b3b3b;
+  border: 1px solid #e5d9c8;
+}
+
+/* 🔥 OLIVE GREEN ON HOVER */
+.btn.secondary:hover {
+  background: #6b8e23;
+  color: white;
+  border-color: #6b8e23;
+}
+
+/* ===================== */
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-text {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding: 60px 16px 80px;
+  }
+}
